@@ -11,10 +11,10 @@ public class FarmerApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(FarmerApplication.class, args);
 	}
-	 @Bean 
+	/* @Bean 
 	 RestTemplate getRs() {
 		  RestTemplate rt=new RestTemplate();
 		  return rt;
-		  }
+		  }*/
 
 }
